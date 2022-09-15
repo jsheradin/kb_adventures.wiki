@@ -1,5 +1,3 @@
-# Equipment
-
 These are the tools and materials that I regularly use. I bought them all with my own money and make no claims that they're the best.
 
 ## Tools
