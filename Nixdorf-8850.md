@@ -1,4 +1,4 @@
-I believe this keyboard was designed by people who have never seen a keyboard before. It's about as far from traditional as possible in all aspects. Even the case omits the traditional screws or clips in favor of a cammed latch mechanism. Albeit weirdly shaped, it features doubleshot keycaps with the windowed keys having noticeably different yellowing. I'm not sure if they're a different plastic or if the formulation of UV stabilizer was different.
+I believe this keyboard was designed by people who have never seen a keyboard before. It's about as far from traditional as possible in all aspects. Even the case omits the traditional screws or clips in favor of a cammed latch mechanism. Albeit weirdly shaped, it features doubleshot keycaps with the windowed keys having noticeably different yellowing. I'm not sure if they're a different plastic or if it's just a different formulation of UV stabilizer.
 
 ![image](https://raw.githubusercontent.com/jsheradin/kb_adventures/master/Nixdorf%208850/IMG_20220512_180917.jpg)
 ![image](https://raw.githubusercontent.com/jsheradin/kb_adventures/master/Nixdorf%208850/IMG_20220512_195208.jpg)
